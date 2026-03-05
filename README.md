@@ -1,5 +1,5 @@
 For npm:
-npm i
+npm i,
 npm run dev
 
 For Docker:
