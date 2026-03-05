@@ -1,0 +1,38 @@
+// === ЦВЕТА ===
+$color-primary: #3b82f6;
+$color-secondary: #1e293b;
+$color-success: #10b981;
+$color-warning: #f59e0b;
+$color-danger: #ef4444;
+
+$color-text-dark: #1f2937;
+$color-text-medium: #6b7280;
+$color-text-light: #9ca3af;
+
+$color-bg-light: #f3f4f6;
+$color-bg-lighter: #f9fafb;
+$color-white: #ffffff;
+$color-border: #e5e7eb;
+
+// === SPACING ===
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+// === SIZING ===
+$border-radius: 8px;
+
+// === SHADOWS ===
+$shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+$shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+$shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+
+// === TRANSITIONS ===
+$transition: all 0.2s ease;
+
+// === BREAKPOINTS ===
+$bp-sm: 640px;
+$bp-md: 768px;
+$bp-lg: 1024px;
